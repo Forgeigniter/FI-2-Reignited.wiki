@@ -1,3 +1,3 @@
-###Welcome to the FI-2-Reignited wiki!  
+### Welcome to the FI-2-Reignited wiki!  
 
 Helpful information should be posted here...
